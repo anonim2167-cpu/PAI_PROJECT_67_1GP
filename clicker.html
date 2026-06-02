@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl1.css">
+    <title>Cliker</title>
+</head>
+<body>
+       <div id="Rom" style="height: 35px; width: 90px; border-radius: 20%; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; background-color: antiquewhite;">Rom Home</div> 
+       <div>
+            <ol style="float: right;">
+                <li>
+                    <i>Mnożniki</i>
+                    <ul>
+                        <div>
+                            <button id="x1.5B">x1.5</button> <br>cena: <p id="cena1"></p>
+                            <button id="x2B">x2</button> <br>cena: <p id="cena2"></p>
+                        </div>
+                    </ul>
+                </li>
+
+                <li>
+                    <i>Kulistość</i>
+                    <ul>
+                        <div>
+                            <input type="range" id="kulistosc" min="0" max="50"/>
+                        </div>
+                    </ul>
+                </li>
+            </ol>
+       </div>
+
+       <h1 style="margin-left: 40%; color: azure;">CLICK ANYTHING!</h1>
+       <h1 style="color: aliceblue; display: inline-block;">Best score: <p id="Bestscore"></p></h1>
+       <h1 id="1" style="margin-left: 47%; cursor:default; color: azure; margin-top: -160px;">0</h1>
+        
+        <div style="margin-left: 0px; margin-top: 5%; height: 600px; width: 650px;">
+            <div id="clicker" style="background-image: url(output.jpg); width: 500px; height: 500px; margin-left: 100%; background-repeat: no-repeat; background-size: 100% 100%;"></div>
+        </div>
+        <h3 style="color: azure; display: inline-block;">Wprowadź klikacza: </h3><input type="file" id="input" accept="image/*" />
+        <h3 style="color: azure; display: inline-block;">Wprowadź muzyczke: </h3><input type="file" id="audioFile" accept="audio/*">
+        <div id="audioBs">
+            <button id="playA">></button>
+            <button id="pauseA">||</button>
+        </div>
+        <button id="wyplata" style="margin-left: 40%; width: 100px; background-color: gold; color: coral; border: dotted black;">WYPŁAĆ</button>
+    <script src="skryptJS1.js"></script>
+</body>
+</html>

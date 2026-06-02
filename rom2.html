@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROM</title>
+    <link rel="stylesheet" href="stylROM.css">
+</head>
+<body id="bodyB">
+    <h1 style="color: azure; margin-left: 40%;">ROM Games And More</h1>
+    <div id="timer"></div>
+    <div>
+        <div class="krzak" style="width: 10px; height: 10000px; background: rgb(0, 0, 0); position: absolute;"></div>
+        <div class="krzak" style="width: 87px; height: 10px; background: rgb(0, 0, 0); position: absolute; top: 80px;"></div>
+        <div class="krzak" style="width: 10000px; height: 10px; background: rgb(0, 0, 0); position: absolute; top: 80px; left: 160px;"></div>
+        <div class="krzak" style="width: 1283px; height: 10px; background: rgb(0, 0, 0); position: absolute; top: 810px;"></div>
+        <div class="krzak" style="width: 1283px; height: 10px; background: rgb(0, 0, 0); position: absolute; top: 810px; left: 1370px;"></div>
+    </div>
+
+    <div class="teleport" data-url="rom.html" style="left: 70px; top: -100px;"></div>
+    <div class="drabinki" style="left: 100px; top: -100px;"></div>
+
+    <div class="teleport" data-url="kasyno.html" style="left: 1280px; top: 1200px;"></div>
+    <div class="drabinki" style="left: 1300px; top: 800px;"></div>
+    <div id="blokada"></div>
+
+    <div id="kliker" style="left: 1500px; top: 160px;"></div>
+    <div id="auto" style="left: 1000px; top: -9600px; "></div>
+    <div id="japki" style="left: 900px; top: 500px;"></div>
+
+    <div class="tools">
+        <button id="swicherLight" style="background-image: url('moon.png'); width: 30px; height: 30px;"></button>
+        <button id="settingsButton" style="background-color: rgb(99, 99, 99); background-image: url('icons/settingsICO.png'); background-size: 100% 100%; width: 50px; height: 50px; border-radius: 100%;"></button>
+    </div>
+
+    <!-- <div id="reklama">ss</div> -->
+
+    <div id="corfim">
+        <button id="CorfimB">Potwierdz</button>
+        <button id="anulujB">Anuluj</button>
+    </div>
+
+    <div id="settings">
+        <input type="text" id="playerName" />
+        <button id="SaveSettings">Save</button>
+        <button id="clear">USUŃ DANE</button>
+    </div>
+
+    <div id="starter">
+        <button id="skip">SKIP</button>
+        <div id="text" style="color: aliceblue;">
+
+        </div>
+    </div>
+    
+    <img src="KASYNO.png" alt="" style="top: 660px; left: 1150px; width: 150px; position: absolute;" />
+
+
+    <div id="player"></div>
+    <script src="skryptJS0.js"></script>
+    <script src="player.js"></script>
+    <script src="autosave.js"></script>
+</body>
+</html>
